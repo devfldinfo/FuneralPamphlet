@@ -1,0 +1,209 @@
+
+\documentclass{article}
+\usepackage{FP}
+\usepackage{graphicx}
+\usepackage{multicol}
+\begin{document}
+
+\begin{titlepage}
+  \centering
+  \vspace*{0.1\textheight}
+  {\fontsize{60}{72}\selectfont \bfseries Nelisile Zondi \par}
+  \vspace{0.1\textheight}
+  \includegraphics[height=0.3\textheight,keepaspectratio]{input/image.jpg}
+  \par\vspace{0.1\textheight}
+  {\huge 23/12/1966 - 23/12/2026 \par}
+\end{titlepage}
+
+\clearpage
+\begin{multicols}{2}
+\setlength{\columnseprule}{0.3pt}
+\begin{hymn}{139}{Not to be of the wise}{\#337}
+\begin{stanza}
+Mangingabi kwabacebile nezazi\\
+Nezikhulu, ngituswe yibo,\\
+Kodwa inhliziyo yam' ilangazela,\\
+Ngibalwe nabathembekile.
+\end{stanza}
+\begin{chorus}
+\setchorusline{Mangibalwe ngithembekile ngiqotho,}
+Mangibalwe ngithembekile ngiqotho,\\
+Ngibalwe noKristu nabayingcosana;\\
+Ngibalwe, ngibalwe,\\
+Ngibalwe nabathembekile.
+\end{chorus}
+\begin{stanza}
+Kungahle ngingalwi empini yesono\\
+Emaviyweni aphambili;\\
+La ngibekwé khona ngingenaludumo\\
+Ngingakumela ukulunga.
+\end{stanza}
+\begin{stanza}
+Ngethabile nxa iNkosi yaneliswa\\
+Yinkonzo yami mihla yonke;\\
+Ngizokuma lapho ngidingeka khona,\\
+NgiMlandele Ongiholayo.
+\end{stanza}
+\end{hymn}
+
+\begin{hymn}{10}{Is there anyone can help us}{\#47}
+\begin{stanza}
+Ngubani ongasisiza, oqonda inhliziyo,\\
+Laph' ameva ehlaba kuze kophe,\\
+Yena osihawukela, asinike ngothando\\
+Isibusiso esisidingayo?
+\end{stanza}
+\begin{chorus}
+\setchorusline{NguJesu, oyedwa,}
+NguJesu, oyedwa,\\
+Othandeka kuYise, nguYena!\\
+Lapho izinkathazo\\
+Nohlupho lufika,\\
+UMhlobo othembekile, nguJesu.
+\end{chorus}
+\begin{stanza}
+Ngubani ongasisiza, aphumuze isoni,\\
+Nxa inhliziyo isindwa lusizi,\\
+Onokusithethelela sibe nenkululeko,\\
+Sihlanzwe ngegazi, sihlambuluke?
+\end{stanza}
+\begin{stanza}
+Ngubani ongasisiza es'godini sokufa,\\
+Ozohamba nathi ebumnyameni,\\
+Ozokhanyisa indlela axoshe ukwesaba,\\
+Samukelwe ekhaya naphakade?
+\end{stanza}
+\end{hymn}
+
+\begin{hymn}{239}{Art thou waiting}{\#401}
+\begin{stanza}
+Ululindela yini\\
+Usuku lweNkosi?\\
+Izobuya masinya\\
+Njengokusho kwaYo.
+\end{stanza}
+\begin{chorus}
+\setchorusline{Phakamisa ikhanda,}
+Phakamisa ikhanda,\\
+Ngoba iNkosi iza;\\
+Yiba qotho enhliz'yweni,\\
+Linda, ukhuleke.
+\end{chorus}
+\begin{stanza}
+Imibuso yomhlaba,\\
+Nobukhulu bayo\\
+Yolahlwa othulini\\
+Ngaleso sikhathi.
+\end{stanza}
+\begin{stanza}
+Qaphela, iminako\\
+Nengcebo yomhlaba\\
+Zingasusi uthando\\
+LokuMjabulisa.
+\end{stanza}
+\begin{stanza}
+Ubusisiwe yena\\
+Othembekileyo,\\
+Elinda, enothando\\
+Olunganciphiyo.
+\end{stanza}
+\end{hymn}
+
+\begin{hymn}{136}{Abide with me}{\#170}
+\begin{stanza}
+Hlala nami, Nkosi, sekuyahlwa,\\
+Ngesab' ukwanda kokubi njalo;\\
+Noma ngidunyazwa ngabangane,\\
+Wen' Ongahlubuki, hlala nami.
+\end{stanza}
+\begin{stanza}
+Masinyane impilo yodlula,\\
+Iphele injabulo nodumo;\\
+Konke okwezwe kuyaguquka,\\
+Wen' Ongaguquki, hlala nami.
+\end{stanza}
+\begin{stanza}
+NgiyaKudinga is'khathi sonke,\\
+Umsa waKho unqoba isitha;\\
+Ngoholwa ngubani mhla Ungekho?\\
+Noma kuvelani, hlala nami.
+\end{stanza}
+\begin{stanza}
+Useduze, angesab' isitha,\\
+Angicindezelwa yizinhlungu;\\
+KuWe, ukufa akunadosi,\\
+Ngonqoba uma Uhlala nami.
+\end{stanza}
+\end{hymn}
+
+\begin{hymn}{237}{Fading away like the stars}{\#397}
+\begin{stanza}
+Sishona njengenkanyezi yokusa\\
+Ecinywa ngukukhanya kwelanga;\\
+Sizodlula kanjalo emhlabeni,\\
+Sikhunjulwe ngesikwenzileyo.
+\end{stanza}
+\begin{chorus}
+\setchorusline{Sizokhunjulwa, sizokhunjulwa,}
+Sizokhunjulwa, sizokhunjulwa,\\
+Sizokhunjulwa ngesikwenzile;\\
+Sizodlula kanjalo emhlabeni,\\
+Sikhunjulwe ngesikwenzileyo.
+\end{chorus}
+\begin{stanza}
+Abanye bazoqhuba sishonile\\
+Bavune lapho esahlwanyela,\\
+Kumelwe abahlwanyeli bamuke,\\
+Bakhunjulwe ngabakwenzileyo.
+\end{stanza}
+\begin{stanza}
+Kuphela iqiniso esalisho,\\
+Nembewu ehlwanyelwe siphila,\\
+Kuzoqhubeka singasakhunjulwa;\\
+Kuyizithelo zezenzo zethu.
+\end{stanza}
+\begin{stanza}
+UMsindisi uzoqoqa abaKhe,\\
+Bazuze umqhele wentokozo,\\
+Bonke abalandeli abaqotho\\
+Bazokhunjulwa ngabakwenzile.
+\end{stanza}
+\end{hymn}
+
+\begin{hymn}{64}{I have only one life}{\#93}
+\begin{stanza}
+Nginempilo inye ezweni,\\
+Injengenkungu edlulayo.\\
+Ngifuna umcebo wezulu\\
+Amathuba engakapheli.
+\end{stanza}
+\begin{chorus}
+\setchorusline{Impilo eyodwa!}
+Impilo eyodwa!\\
+Ngingeyigodle eNkosini;\\
+Ngizophila kanye,\\
+Ngifisa is'busiso saYo.
+\end{chorus}
+\begin{stanza}
+Ngingalahlekelwa yimpilo,\\
+Bese ngizuza okwekhulu;\\
+Ngizokufa njengenhlwanyelo,\\
+Bese ngizuza okungcono.
+\end{stanza}
+\begin{stanza}
+Le mpilo eyodwa idingwa\\
+Ukusiza abadukayo;\\
+Ngivuma ukuzinikela\\
+Ngenze lokho engingakwenza.
+\end{stanza}
+\begin{stanza}
+Le mpilo, umnikel' omncane,\\
+Izwe nenyama kuyahlupha,\\
+Noma ngilingwa ngizokhonza\\
+INkosi ngenhliziyo yonke.
+\end{stanza}
+\end{hymn}
+
+
+\end{multicols}
+\end{document}
